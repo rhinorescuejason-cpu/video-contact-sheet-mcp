@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rhinorescuejason-cpu/video-contact-sheet-mcp",
+  "title": "Video Contact Sheet & VIDEO.md MCP",
+  "description": "Local FFmpeg MCP generating 3x3/4x4 keyframe contact sheets, scene cuts & VIDEO.md timelines.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/rhinorescuejason-cpu/video-contact-sheet-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://shortscutai.com/calculators/video-md-pacing-analyzer",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/rhinorescuejason-cpu/video-contact-sheet-mcp/releases/download/v0.1.0/video-contact-sheet-mcp-0.1.0.mcpb",
+      "fileSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

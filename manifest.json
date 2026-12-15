@@ -1,0 +1,30 @@
+{
+  "manifest_version": "0.2",
+  "name": "video-contact-sheet-mcp",
+  "display_name": "Video Contact Sheet & VIDEO.md MCP",
+  "version": "0.1.0",
+  "description": "Local FFmpeg MCP server generating 3x3/4x4 keyframe contact-sheet PNGs, scene cuts & VIDEO.md shot timelines for AI coding agents.",
+  "author": {
+    "name": "ShortsCutAI",
+    "url": "https://shortscutai.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rhinorescuejason-cpu/video-contact-sheet-mcp"
+  },
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "bin/video-contact-sheet-mcp.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/bin/video-contact-sheet-mcp.mjs", "--mcp"]
+    }
+  },
+  "tools": [
+    { "name": "detect_scene_cuts", "description": "Detect scene-change cut timestamps and shot pacing metrics" },
+    { "name": "render_contact_sheet", "description": "Render low-token 3x3/4x4 keyframe contact-sheet PNG (-n)" },
+    { "name": "export_video_md", "description": "Generate structured VIDEO.md shot timeline with optional SRT" },
+    { "name": "extract_keyframe_strip", "description": "Extract individual 720px keyframe PNGs at exact timestamps" }
+  ]
+}

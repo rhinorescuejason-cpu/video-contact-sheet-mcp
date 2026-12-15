@@ -1,0 +1,44 @@
+{
+  "name": "video-contact-sheet-mcp",
+  "version": "0.1.0",
+  "description": "Zero-dependency local FFmpeg MCP Server & CLI letting Claude Code, Codex & GPT-6.3 Astra watch any local video via scene-cut detection, 3x3/4x4 keyframe contact-sheet PNGs, and VIDEO.md timelines.",
+  "type": "module",
+  "bin": {
+    "video-contact-sheet-mcp": "./bin/video-contact-sheet-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "manifest.json",
+    "LICENSE",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "ffmpeg",
+    "video-to-markdown",
+    "video-md",
+    "contact-sheet",
+    "scene-detection",
+    "claude-code",
+    "codex",
+    "gpt-6-3-astra"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rhinorescuejason-cpu/video-contact-sheet-mcp.git"
+  },
+  "homepage": "https://shortscutai.com/calculators/video-md-pacing-analyzer"
+}
