@@ -1,6 +1,7 @@
 # video-contact-sheet-mcp
 
 [![CI](https://github.com/rhinorescuejason-cpu/video-contact-sheet-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/rhinorescuejason-cpu/video-contact-sheet-mcp/actions/workflows/ci.yml)
+[![Glama MCP Server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-contact-sheet-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-contact-sheet-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 
@@ -42,6 +43,12 @@ node ./bin/video-contact-sheet-mcp.mjs video-md my_short.mp4 --srt captions.srt 
 - [`astra-video-guard`](https://github.com/rhinorescuejason-cpu/astra-video-guard) (Glama A · Official MCP Registry) — GPT-6.3 Astra 272K/512MB guard & A/V sync audit
 - [`video-edl-nle-mcp`](https://github.com/rhinorescuejason-cpu/video-edl-nle-mcp) (Glama A · Official MCP Registry) — AI JSON EDL → DaVinci / Premiere / FCPXML
 - **Full Open-Source Hub & 14 Free Local Creator Tools:** https://shortscutai.com/open-source
+
+## Glama MCP Server Listing
+
+[![video-contact-sheet-mcp MCP server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-contact-sheet-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-contact-sheet-mcp)
+
+Official Glama listing & inspection details: https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-contact-sheet-mcp
 
 ## License
 
