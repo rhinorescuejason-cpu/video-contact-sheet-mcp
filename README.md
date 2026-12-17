@@ -1,6 +1,7 @@
 # video-contact-sheet-mcp
 
 [![CI](https://github.com/rhinorescuejason-cpu/video-contact-sheet-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/rhinorescuejason-cpu/video-contact-sheet-mcp/actions/workflows/ci.yml)
+[![GitHub stars](https://img.shields.io/github/stars/rhinorescuejason-cpu/video-contact-sheet-mcp?style=social)](https://github.com/rhinorescuejason-cpu/video-contact-sheet-mcp/stargazers)
 [![Glama MCP Server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-contact-sheet-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-contact-sheet-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
@@ -49,6 +50,10 @@ node ./bin/video-contact-sheet-mcp.mjs video-md my_short.mp4 --srt captions.srt 
 [![video-contact-sheet-mcp MCP server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-contact-sheet-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-contact-sheet-mcp)
 
 Official Glama listing & inspection details: https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-contact-sheet-mcp
+
+## Support
+
+If `video-contact-sheet-mcp` saved you time or VLM tokens, please consider giving it a ⭐ on [GitHub](https://github.com/rhinorescuejason-cpu/video-contact-sheet-mcp) — it helps others discover the project!
 
 ## License
 
