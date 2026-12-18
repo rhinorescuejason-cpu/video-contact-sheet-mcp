@@ -6,6 +6,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rhinorescuejason-cpu-video-contact-sheet-mcp-3fb1e141/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rhinorescuejason-cpu-video-contact-sheet-mcp-3fb1e141)
+
 **Let Claude Code, Codex (GPT-6.3 Astra), and Cursor watch any local video in 1 low-token contact-sheet PNG + a structured `VIDEO.md` shot timeline—100% locally via FFmpeg with zero npm dependencies.**
 
 <p align="center">
